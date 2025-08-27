@@ -1,4 +1,5 @@
 import pandas as pd
+import numpy as np
 import os
 import traceback
 import sys
@@ -8,9 +9,9 @@ from llm_adapters import OpenAIAdapter
 from notebook_utils import NotebookWriter
 
 # --- API 配置 ---
-BASE_URL = "https://api.openai.com/v1"  # 代理/兼容API端点
-OPENAI_API_KEY = "sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" # 真实API密钥
-MODEL_NAME = "gpt-4o" # 模型名称
+BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+OPENAI_API_KEY = "sk-353925f6501b4c6c980e9b4e15dcb3cb"
+MODEL_NAME = "qwen3-coder-480b-a35b-instruct" 
 
 
 class SimpleCodeInterpreter:
